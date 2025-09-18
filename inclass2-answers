@@ -1,0 +1,9 @@
+
+Q1) we don't need to run this file as an administrator
+Q2) lab.js reads and prints the file in the console
+Q3) node is asynchronous and reading the file runs in the background 
+Q4) it converts the string to utf8
+Q5) we dont need to convert it because we're using res.write
+Q6) we can use ajax, it is capable of serving all types of files without having to change the code
+Q7) we can create different routes within the same server
+
